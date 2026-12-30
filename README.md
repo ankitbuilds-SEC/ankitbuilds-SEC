@@ -212,7 +212,7 @@ Internship experience in the Data Science and Analytics domain.
 <img src="https://img.shields.io/badge/PORTFOLIO-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
 </a>
 
-<a href="mailto:ankitkumar.data39@gmail.com">
+<a href="mailto:ankitkumar.techprofile@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
