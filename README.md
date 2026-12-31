@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05001A,35:24105A,70:007BFF,100:00E5FF&height=250&section=header&text=ANKIT%20KUMAR&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=ASPIRING%20DATA%20ANALYST&descSize=20&descAlignY=60" width="100%"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=ASPIRING+DATA+ANALYST;EXCEL+%7C+PYTHON+%7C+DATA+ANALYTICS;99%2C441+CUSTOMER+RECORDS+ANALYZED;LEARNING+SQL+AND+POWER+BI;TRANSFORMING+DATA+INTO+INSIGHTS"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=ASPIRING+DATA+ANALYST;EXCEL+%7C+DATA+ANALYTICS;99%2C441+CUSTOMER+RECORDS+ANALYZED;LEARNING+SQL+AND+POWER+BI;TRANSFORMING+DATA+INTO+INSIGHTS"/>
 
 <br/>
 
@@ -36,13 +36,13 @@
 - 🎓 **Education:** B.Tech in Artificial Intelligence & Data Science
 - 📅 **Graduation:** 2027
 - 📊 **Career Goal:** Data Analyst
-- 📈 **Hands-on Skills:** Microsoft Excel, PivotTables, PivotCharts, Data Cleaning and Dashboard Development
-- 🐍 **Programming:** Python for Data Analysis
-- 🗄️ **Currently Learning:** SQL and Power BI
+- 📈 **Hands-on Skills:** Microsoft Excel, Data Cleaning, EDA and Dashboard Development
+- 🗄️ **Currently Learning:** SQL
+- 🐍 **Learning Roadmap:** Python, Power BI and Statistics
 - 🤖 **Exploring:** Generative AI for Data Analytics
-- 🚀 **Latest Project:** Olist E-Commerce Customer Analysis
-- 📂 **Dataset Analyzed:** 99,441 Customer Records
-- 💬 **Developing:** Business Communication and Data Storytelling
+- 🚀 **Completed Project:** Olist E-Commerce Customer Analysis
+- 📂 **Records Analyzed:** 99,441
+- 💬 **Developing:** Professional Communication and Data Storytelling
 - 💼 **Open to:** Data Analyst Internships and Fresher Opportunities
 
 <br clear="right"/>
@@ -53,33 +53,28 @@
 
 # ⚡ TECHNICAL SKILLS
 
-### Data Analytics & Visualization
+### Hands-on Analytics Skills
 
 <img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SEABORN-4C72B0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-
-### Excel Analytics Skills
-
 <img src="https://img.shields.io/badge/DATA_CLEANING-007BFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/PIVOT_TABLES-217346?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DATA_VALIDATION-00C853?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/EDA-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DASHBOARDS-00B8D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PIVOT_TABLES-217346?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PIVOT_CHARTS-007BFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/INTERACTIVE_SLICERS-00B8D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DASHBOARD_DEVELOPMENT-8A2BE2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DATA_STORYTELLING-FF9800?style=for-the-badge"/>
 
-### Currently Learning
+### Learning & Upcoming Technologies
 
 <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/GENERATIVE_AI-8A2BE2?style=for-the-badge"/>
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
 </div>
 
@@ -87,21 +82,25 @@
 
 <div align="center">
 
-# 🚀 FEATURED PROJECTS
+# 🚀 FEATURED PROJECT
 
-*Real datasets. Practical analysis. Meaningful insights.*
+*Real-world data. Practical analysis. Meaningful insights.*
 
 </div>
 
 ## 🛒 Olist E-Commerce Customer Analysis Dashboard
 
 <img src="https://img.shields.io/badge/STATUS-COMPLETED-00C853?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FEATURED-PROJECT-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROJECT-01-8A2BE2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MICROSOFT_EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 
-An end-to-end Excel data analytics project analyzing Brazilian e-commerce customer records to understand repeat customer patterns and geographical distribution.
+### 📌 Project Overview
 
-### 📊 Project Highlights
+An end-to-end Excel data analytics project using the Brazilian Olist e-commerce customer dataset.
+
+The objective is to understand customer behaviour, repeat customer patterns and geographical distribution through data cleaning, exploratory data analysis and interactive dashboard development.
+
+### 📊 Key Performance Indicators
 
 <div align="center">
 
@@ -112,6 +111,7 @@ An end-to-end Excel data analytics project analyzing Brazilian e-commerce custom
 | Repeat Customers | 2,997 |
 | One-time Customers | 93,099 |
 | Repeat Customer Rate | 3.12% |
+| One-time Customer Rate | 96.88% |
 | Brazilian Federal Units | 27 |
 | Distinct City Names | 4,119 |
 | Dynamic KPI Cards | 6 |
@@ -122,33 +122,57 @@ An end-to-end Excel data analytics project analyzing Brazilian e-commerce custom
 
 ### 🔍 Project Workflow
 
-- Data Understanding and Exploration
-- Data Cleaning and Validation
+- Data Understanding
+- Data Cleaning
+- Data Quality Validation
 - Exploratory Data Analysis
 - Repeat Customer Analysis
-- State-wise and City-wise Analysis
+- State-wise Customer Analysis
+- City-wise Customer Analysis
 - Dynamic KPI Development
-- Interactive Dashboard Creation
-- Slicer Integration
-- Dashboard Quality Testing
+- Interactive Dashboard Development
+- Dashboard Testing
 - Business Insights and Recommendations
+
+### 📈 Dashboard Features
+
+- Six dynamic KPI cards
+- Customer repeat status doughnut chart
+- Top five states bar chart
+- Top ten cities bar chart
+- Interactive state slicer for city analysis
+- Professional dark-theme dashboard
+- Validated analytical results
 
 ### 💡 Key Business Insights
 
-- São Paulo contributes approximately **41.98%** of total customer records.
-- The top five states account for approximately **77.18%** of customer records.
-- Approximately **3.12%** of unique customers appear multiple times.
+- São Paulo contributes **41.98%** of total customer records.
+- The top five states account for approximately **77.18%** of total customer records.
+- Only **3.12%** of unique customers appear multiple times in the dataset.
+- São Paulo is the leading city name with **15,540 customer records**.
 - The top ten city names account for approximately **35.24%** of total customer records.
 
-### 🛠️ Tools Used
+### 🎯 Business Recommendations
 
-Microsoft Excel, Excel Formulas, PivotTables, PivotCharts, Interactive Slicers, Data Visualization and Data Storytelling.
+- Investigate customer loyalty and repeat purchase opportunities.
+- Explore targeted marketing in high-demand regions.
+- Evaluate regional distribution using additional sales and logistics data.
+- Identify growth opportunities in less represented markets.
 
-### 📌 Analytical Limitations
+### 🛠️ Tools & Technologies
 
-Customer record frequency is used as a proxy for repeat purchase behaviour. Actual retention, successful orders, revenue and profitability are not verified by this customer-only analysis.
+Microsoft Excel, Excel Formulas, PivotTables, PivotCharts, Interactive Slicers, Data Cleaning, Data Validation, EDA, Data Visualization and Data Storytelling.
 
-The state slicer filters the city chart, while other dashboard metrics represent the overall dataset.
+### 🧮 Excel Functions Used
+
+`TRIM` `CLEAN` `PROPER` `UPPER` `TEXT` `COUNTIF` `COUNTBLANK` `COUNTA` `UNIQUE` `IF` `SUM`
+
+### 📋 Analytical Limitations
+
+- Customer record frequency is used as a proxy for repeat purchase behaviour.
+- Actual customer retention, successful orders, revenue and profitability require additional datasets.
+- City names may be shared across different states.
+- The state slicer filters the city chart, while other dashboard metrics represent the overall dataset.
 
 <div align="center">
 
@@ -156,74 +180,33 @@ The state slicer filters the city chart, while other dashboard metrics represent
 <img src="https://img.shields.io/badge/VIEW_COMPLETE_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
+<a href="https://github.com/ankitbuilds-SEC/Olist-Ecommerce-Customer-Analysis/archive/refs/heads/main.zip">
+<img src="https://img.shields.io/badge/DOWNLOAD_PROJECT-217346?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </div>
 
 ---
 
-## 📂 Other Analytics Projects
+<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+# 📊 DATA ANALYTICS WORKFLOW
 
-### 🛍️ Blinkit Data Analysis
+</div>
 
-**Python | Pandas | NumPy | Matplotlib | Seaborn**
-
-Retail data exploration and visualization to identify business patterns and meaningful insights.
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🔎 Google Search Analysis
-
-**Python | Data Analysis | Visualization**
-
-Exploration of Google search data to understand trends and identify patterns.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🌍 World Bank Excel Dashboard
-
-**Excel | PivotTables | Data Visualization**
-
-Country-level GDP purchasing power parity analysis using World Bank data and Excel.
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📊 Sales Analytics Dashboard
-
-**Python | Streamlit**
-
-Interactive sales data visualization and analytics dashboard.
-
-<a href="https://sales-dashboard-emfckt7ewgwn29aglzhjum.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DASHBOARD-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-### 💰 Personal Finance Dashboard
-
-**Data Analytics | Data Visualization**
-
-A personal finance tracking and visualization project focused on understanding financial patterns.
-
-</td>
-</tr>
-
-</table>
+```mermaid
+flowchart TD
+    A[Raw Dataset] --> B[Data Cleaning]
+    B --> C[Data Validation]
+    C --> D[Exploratory Data Analysis]
+    D --> E[Customer Analysis]
+    D --> F[Geographic Analysis]
+    E --> G[Interactive Dashboard]
+    F --> G
+    G --> H[Quality Testing]
+    H --> I[Business Insights]
+    I --> J[Recommendations]
+```
 
 ---
 
@@ -241,24 +224,6 @@ A personal finance tracking and visualization project focused on understanding f
 Internship experience in the Data Science and Analytics domain.
 
 </div>
-
----
-
-<div align="center">
-
-# 📊 PRACTICAL ANALYTICS WORKFLOW
-
-</div>
-
-```mermaid
-flowchart LR
-    A[Raw Data] --> B[Data Cleaning]
-    B --> C[Data Validation]
-    C --> D[Exploratory Analysis]
-    D --> E[Dashboard]
-    E --> F[Business Insights]
-    F --> G[Recommendations]
-```
 
 ---
 
@@ -288,19 +253,19 @@ flowchart LR
 
 <div align="center">
 
-# 🎯 CURRENT LEARNING ROADMAP
+# 🎯 MY DATA ANALYST LEARNING JOURNEY
 
-| Focus Area | Current Progress |
+| Learning Module | Status |
 |:---|:---|
-| 📊 Excel | First End-to-End Project Completed |
-| 🗄️ SQL | Currently Learning |
-| 🐍 Python | Practicing Data Analysis |
-| 📈 Power BI | Upcoming Learning Module |
-| 📐 Statistics | Upcoming Learning Module |
-| 🤖 Generative AI | Exploring AI for Analytics |
-| 💬 Communication | Improving Professional English |
-| 📖 Data Storytelling | Practicing Business Insights |
-| 💼 Interview Preparation | Ongoing |
+| 📊 Excel Analytics Project | ✅ Completed |
+| 🗄️ SQL | 🔄 In Progress |
+| 📈 Power BI | ⏳ Upcoming |
+| 🐍 Python for Data Analytics | ⏳ Upcoming |
+| 📐 Statistics | ⏳ Upcoming |
+| 🤖 AI for Data Analytics | 🔄 Exploring |
+| 💬 Professional Communication | 🔄 In Progress |
+| 📖 Data Storytelling | 🔄 In Progress |
+| 💼 Interview Preparation | 🔄 In Progress |
 
 </div>
 
@@ -315,7 +280,7 @@ flowchart LR
 <img src="https://img.shields.io/badge/REPORTING_ANALYST-007BFF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DATA_ANALYTICS_INTERN-8A2BE2?style=for-the-badge"/>
 
-Actively seeking internship and entry-level opportunities where I can apply my analytical skills, solve practical business problems and continue learning.
+Seeking internship and entry-level opportunities to apply my analytical skills, solve business problems and grow as a Data Analyst.
 
 </div>
 
